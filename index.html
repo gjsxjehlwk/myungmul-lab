@@ -2,8 +2,11 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f5efdf" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f5f7fa" />
     <meta
       name="description"
       content="과학·물리 교사가 직접 만든 수업과 생활 도구를 한곳에서 만나는 명물쌤의 탐구실"
@@ -17,30 +20,72 @@
       content="과학·물리 교사가 직접 만든 수업과 생활 도구"
     />
     <meta property="og:url" content="https://myungmul-lab.vercel.app" />
-    <meta property="og:image" content="https://myungmul-lab.vercel.app/assets/og.png" />
+    <meta
+      property="og:image"
+      content="https://myungmul-lab.vercel.app/assets/og.png"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/favicon.png" type="image/png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
     <title>명물쌤의 탐구실 | 수업용·업무용 도구</title>
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
-</head>
+  </head>
   <body>
-    <a class="skip-link" href="#project-list">프로젝트 목록으로 건너뛰기</a>
+    <a class="skip-link" href="#projects">도구 찾아보기로 건너뛰기</a>
+
+    <svg
+      class="icon-definitions"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <symbol id="icon-external" viewBox="0 0 24 24">
+        <path d="M8 5H5v14h14v-3M12 5h7v7M10 14l9-9" />
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m16 16 4 4" />
+      </symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24">
+        <path d="M12 4v16m-6-6 6 6 6-6" />
+      </symbol>
+      <symbol id="icon-reset" viewBox="0 0 24 24">
+        <path d="M4 10a8 8 0 1 1 1 7M4 4v6h6" />
+      </symbol>
+      <symbol id="icon-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 11v6m0-10v1" />
+      </symbol>
+    </svg>
 
     <header class="site-header">
       <a class="brand" href="#top" aria-label="명물쌤의 탐구실 홈">
         <span class="brand-mark" aria-hidden="true">μ</span>
-        <span>명물쌤의 탐구실</span>
+        <span translate="no">명물쌤의 탐구실</span>
       </a>
-      <nav aria-label="주요 메뉴">
-        <a class="top-chat-link" href="https://inquiry-notebook.pages.dev/" target="_blank" rel="noopener noreferrer">탐구노트 ↗</a>
-        <a class="top-chat-link" href="https://science-chatbot.pages.dev/" target="_blank" rel="noopener noreferrer">과학탐구톡 ↗</a>
+      <nav class="quick-links" aria-label="바로 열기">
+        <a
+          href="https://inquiry-notebook.pages.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >탐구노트<svg class="icon" aria-hidden="true">
+            <use href="#icon-external" /></svg
+          ><span class="sr-only"> (새 탭)</span></a
+        >
+        <a
+          href="https://science-chatbot.pages.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >과학탐구톡<svg class="icon" aria-hidden="true">
+            <use href="#icon-external" /></svg
+          ><span class="sr-only"> (새 탭)</span></a
+        >
+      </nav>
+      <nav class="category-nav" aria-label="도구 분류">
+        <a href="#projects">전체 도구</a>
         <a href="#classroom-tools">수업용 도구</a>
         <a href="#classroom-support-tools">수업 보조 도구</a>
         <a href="#work-tools">업무용 도구</a>
@@ -50,100 +95,176 @@
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">A PHYSICS TEACHER'S LAB NOTE · No. 13</p>
-          <h1 id="hero-title">명물쌤의<br /><span>탐구실</span></h1>
+          <h1 id="hero-title" translate="no">명물쌤의 탐구실</h1>
           <p class="hero-intro">
-            교실의 궁금증에서 출발한 수업 도구와<br />교사의 일손을 덜어주는 업무 도구를 모았습니다.
+            교실의 궁금증에서 출발한 수업 도구와 교사의 일손을 덜어주는 업무
+            도구를 모았습니다.
           </p>
           <a class="primary-button" href="#projects">
-            프로젝트 둘러보기 <span aria-hidden="true">↓</span>
+            도구 찾아보기
+            <svg class="icon" aria-hidden="true"><use href="#icon-down" /></svg>
           </a>
-          <p class="creator-note">과학·물리 교사가 직접 만든 수업용·업무용 도구</p>
+          <p class="creator-note">과학·물리 교사가 직접 만들었습니다.</p>
         </div>
 
-        <div class="hero-sketch" aria-label="속도와 시간의 관계를 나타낸 손그림 그래프">
-          <span class="tape tape-top" aria-hidden="true"></span>
-          <p class="sketch-label">오늘의 질문</p>
+        <div class="hero-sketch">
           <p class="sketch-question">“관찰하면, 무엇이 보일까?”</p>
-          <div class="graph" aria-hidden="true">
-            <span class="axis axis-y"></span>
-            <span class="axis axis-x"></span>
-            <span class="curve"></span>
-            <span class="dot dot-a"></span>
-            <span class="dot dot-b"></span>
-            <span class="dot dot-c"></span>
-            <span class="graph-v">v</span>
-            <span class="graph-t">t</span>
-            <span class="formula">v = v₀ + at</span>
-          </div>
+          <svg
+            class="graph"
+            viewBox="0 0 400 160"
+            role="img"
+            aria-labelledby="graph-title graph-description"
+          >
+            <title id="graph-title">등가속도 운동의 속도·시간 그래프</title>
+            <desc id="graph-description">
+              시간에 따라 속도가 일정한 비율로 증가하는 직선입니다. v = v₀ + at.
+            </desc>
+            <path
+              class="graph-guide"
+              d="M36 45h340M36 85h340M36 125h340M116 15v120M196 15v120M276 15v120M356 15v120"
+            />
+            <path class="graph-axis" d="M36 14v122h345" />
+            <path class="graph-line" d="M36 114 356 30" />
+            <g class="graph-points">
+              <circle cx="116" cy="93" r="5" />
+              <circle cx="196" cy="72" r="5" />
+              <circle cx="276" cy="51" r="5" />
+            </g>
+            <g class="graph-text">
+              <text x="16" y="20">v</text>
+              <text x="381" y="151">t</text>
+              <text x="244" y="22">v = v₀ + at</text>
+            </g>
+          </svg>
           <p class="sketch-foot">관찰 → 질문 → 가설 → 다시 관찰</p>
         </div>
       </section>
 
-      <section class="featured-section section-shell" id="featured" aria-labelledby="featured-title">
-        <div class="section-heading">
-          <div>
-            <p class="section-number">01 / FEATURED</p>
-            <h2 id="featured-title">오늘의 추천 탐구</h2>
-          </div>
-          <p>지금 바로 펼쳐 보기 좋은 추천 기록</p>
-        </div>
-        <div class="featured-grid" id="featured-list"></div>
-      </section>
-
-      <section class="projects-section section-shell" id="projects" aria-labelledby="projects-title">
+      <section
+        class="projects-section section-shell"
+        id="projects"
+        aria-labelledby="projects-title"
+        tabindex="-1"
+      >
         <div class="section-heading projects-heading">
           <div>
-            <p class="section-number">02 / INDEX</p>
             <h2 id="projects-title">도구 찾아보기</h2>
           </div>
-          <p>수업과 업무를 구분해 필요한 도구를 빠르게 찾아보세요.</p>
+          <p>수업과 업무에 필요한 도구를 찾아보세요.</p>
         </div>
 
         <div class="search-panel" role="search">
-          <label for="project-search">프로젝트 검색</label>
+          <label for="project-search">도구 검색</label>
           <div class="search-row">
             <div class="search-box">
-              <span aria-hidden="true">⌕</span>
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-search" />
+              </svg>
               <input
                 id="project-search"
                 type="search"
-                placeholder="예: 운동, AI, 서명, 일정"
+                name="q"
+                placeholder="예: 운동, AI, 서명, 일정…"
                 autocomplete="off"
+                enterkeyhint="search"
+                aria-controls="project-list"
               />
             </div>
-            <button class="reset-button" id="reset-filters" type="button">검색·필터 초기화</button>
+            <button
+              class="reset-button"
+              id="reset-filters"
+              type="button"
+              aria-label="검색·필터 초기화"
+            >
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-reset" /></svg
+              ><span>초기화</span>
+            </button>
           </div>
-          <div class="filter-row" aria-label="도구 용도">
-            <button class="filter-button is-active" type="button" data-type="전체" aria-pressed="true">전체 도구</button>
-            <button class="filter-button" type="button" data-type="수업용 도구" aria-pressed="false">수업용 도구</button>
-            <button class="filter-button" type="button" data-type="수업 보조 도구" aria-pressed="false">수업 보조 도구</button>
-            <button class="filter-button" type="button" data-type="업무용 도구" aria-pressed="false">업무용 도구</button>
+          <div class="filter-row" role="group" aria-label="도구 용도">
+            <button
+              class="filter-button is-active"
+              type="button"
+              data-type="전체"
+              aria-pressed="true"
+            >
+              전체 도구
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-type="수업용 도구"
+              aria-pressed="false"
+            >
+              수업용 도구
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-type="수업 보조 도구"
+              aria-pressed="false"
+            >
+              수업 보조 도구
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-type="업무용 도구"
+              aria-pressed="false"
+            >
+              업무용 도구
+            </button>
           </div>
         </div>
 
+        <section
+          class="featured-section"
+          id="featured"
+          aria-labelledby="featured-title"
+        >
+          <div class="featured-heading">
+            <h3 id="featured-title">오늘의 추천 탐구</h3>
+            <p>지금 바로 펼쳐 보기 좋은 추천 기록</p>
+          </div>
+          <ul
+            class="featured-grid"
+            id="featured-list"
+            aria-label="추천 탐구 도구"
+          ></ul>
+        </section>
+
         <div class="results-head">
           <p id="result-count" role="status" aria-live="polite"></p>
-          <span aria-hidden="true">● 운영 중인 프로젝트</span>
+          <span class="results-note">도구는 새 탭에서 열립니다</span>
         </div>
 
         <div class="tool-groups" id="project-list"></div>
         <div class="empty-state" id="empty-state" hidden>
-          <p class="empty-icon" aria-hidden="true">∅</p>
-          <h3>찾는 프로젝트가 없어요</h3>
+          <svg class="empty-icon icon" aria-hidden="true">
+            <use href="#icon-search" />
+          </svg>
+          <h3>찾는 도구가 없어요</h3>
           <p>검색어를 바꾸거나 필터를 초기화해 보세요.</p>
-          <button class="primary-button" id="empty-reset" type="button">전체 프로젝트 보기</button>
+          <button class="primary-button" id="empty-reset" type="button">
+            전체 도구 보기
+          </button>
         </div>
       </section>
     </main>
 
     <footer>
-      <p><strong>명물쌤의 탐구실</strong></p>
+      <p><strong translate="no">명물쌤의 탐구실</strong></p>
       <p>작은 질문이 오래 기억되는 탐구가 되기를.</p>
-      <p class="footer-formula" aria-hidden="true">F = ma · E = ½mv² · λ = v/f</p>
+      <a class="back-to-top" href="#top">맨 위로</a>
     </footer>
 
     <script src="projects.js"></script>
     <script src="script.js"></script>
+    <noscript
+      ><p class="noscript-message">
+        도구 목록을 보려면 브라우저에서 JavaScript를 켜 주세요. 상단의
+        탐구노트와 과학탐구톡은 바로 열 수 있습니다.
+      </p></noscript
+    >
   </body>
 </html>
