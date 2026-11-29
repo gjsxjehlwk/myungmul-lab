@@ -89,7 +89,7 @@ window.PROJECTS = [
     description: "정답 대신 질문과 증거로 학생이 스스로 과학 개념을 발견하도록 돕습니다.",
     type: "수업용 도구",
     category: "AI·수업 활동",
-    url: "https://science-chatbot.bosound.workers.dev",
+    url: "https://science-chatbot.pages.dev/",
     tags: ["과학", "AI", "챗봇", "탐구", "수업"],
     featured: true,
     thumbnail: "assets/thumbnails/science-chatbot.webp",
@@ -106,18 +106,6 @@ window.PROJECTS = [
     featured: false,
     thumbnail: "assets/thumbnails/report-docs.webp",
     notice: "학번·이름 입력 전 학교의 개인정보 운영 기준 확인"
-  },
-  {
-    id: "science-report-slides",
-    title: "과학 탐구 발표 슬라이드 작성기",
-    description: "탐구 주제와 측정값을 입력해 Google Slides 발표 자료와 PDF를 자동 생성합니다.",
-    type: "수업용 도구",
-    category: "과학·탐구",
-    url: "https://script.google.com/macros/s/AKfycbxY6L9Abkxfbnsp0uE9Vyjkxlk0qB5zkWKHq_fSFUYzE0bH9KVcKBWYPEu2tfcp-ZzXcg/exec",
-    tags: ["Apps Script", "Google Slides", "PDF", "탐구", "발표"],
-    featured: false,
-    thumbnail: "assets/thumbnails/report-slide.webp",
-    notice: "Google Drive 파일 생성 권한이 필요할 수 있음"
   },
   {
     id: "random-penalty-roulette",
