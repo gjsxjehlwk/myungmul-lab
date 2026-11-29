@@ -216,18 +216,6 @@ window.PROJECTS = [
     notice: "신청서 내용은 브라우저에 저장 · PDF는 기기에서 생성"
   },
   {
-    id: "training-sign-registry",
-    title: "연수서명부",
-    description: "연수 참석자 서명을 수집하고 등록 현황을 관리하는 Apps Script 서명부입니다.",
-    type: "업무용 도구",
-    category: "교사 업무",
-    url: "https://script.google.com/macros/s/AKfycbwAMCLBd3sJYo8CBs7Qi01qQZQ5NV2CHaYjLJQFokPd012fylnGjLBiaN3c64sk7Pi9cg/exec",
-    tags: ["서명", "연수", "Apps Script", "교사"],
-    featured: false,
-    thumbnail: "assets/thumbnails/sign.webp",
-    notice: ""
-  },
-  {
     id: "ipad-soundboard",
     title: "스마트 교무실 호출벨",
     description: "복도 단말에서 교사를 선택해 교무실 블루투스 스피커로 안내하는 호출 도구입니다.",
