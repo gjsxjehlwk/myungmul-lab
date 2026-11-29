@@ -216,18 +216,6 @@ window.PROJECTS = [
     notice: "신청서 내용은 브라우저에 저장 · PDF는 기기에서 생성"
   },
   {
-    id: "ipad-soundboard",
-    title: "스마트 교무실 호출벨",
-    description: "복도 단말에서 교사를 선택해 교무실 블루투스 스피커로 안내하는 호출 도구입니다.",
-    type: "업무용 도구",
-    category: "교사 업무",
-    url: "https://smart-teacher-call.vercel.app",
-    tags: ["호출", "태블릿", "노트북", "블루투스", "교사"],
-    featured: false,
-    thumbnail: "assets/thumbnails/smart-teacher-call-v2.webp",
-    notice: "기본 이름은 익명이며, 이름 관리에서 기기별로 변경·저장"
-  },
-  {
     id: "teacher-calendar",
     title: "교사용 일정 달력",
     description: "수업과 업무 일정을 간결하게 기록하고 확인하는 교사용 달력입니다.",
